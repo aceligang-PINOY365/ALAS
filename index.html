@@ -12,6 +12,7 @@ href="https://images.8830532.com/wsd-images-prod/tkgemtlbf7/fe_setting/web_logo/
 <meta name="description" content="Pinoy365 official affiliate page. Mag-register at maglaro ng online casino, slots, at sports betting. May bonus, fast payouts, at trusted ng mga Pinoy." />
 <meta name="keywords" content="Pinoy365, Pinoy365 register, online casino Philippines, Pinoy betting" />
 <meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://pinoy-365.github.io/websitepinoy/">
 
 <!-- Open Graph -->
 <meta property="og:title" content="Pinoy365 | Trusted Online Gaming for Pinoys" />
@@ -28,7 +29,7 @@ body{
 margin:0;font-family:'Segoe UI',Arial,sans-serif;
 background:
 linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
-url('https://www.pinoy365.bet/img/common-bg.95368801.jpg') center/cover fixed;
+url('https://www.pinoy365.bet/img/common-bg.95368801.jpg') center/cover no-repeat;
 color:var(--text);overflow-x:hidden;
 }
 body::before{
@@ -113,7 +114,9 @@ padding:12px;z-index:20;
 
 <!-- Mobile CTA -->
 <div class="mobile-cta">
-<a href="https://www.pinoy365.bet/register?affiliateCode=websitepinoy" target="_blank">
+<a href="https://pinoy365agent.pinoy365.bet/register.html"
+target="_blank"
+rel="noopener noreferrer nofollow">
 🎁 Register & Get Bonus
 </a>
 </div>
@@ -123,7 +126,9 @@ padding:12px;z-index:20;
 <img src="https://images.8830532.com/wsd-images-prod/tkgemtlbf7/fe_setting/web_logo/wps_t2_20251128150659.png" class="site-logo">
 <p>Trusted Online Gaming Platform para sa mga Pinoy 🇵🇭</p>
 <div class="cta">
-<a href="https://www.pinoy365.bet/register?affiliateCode=websitepinoy" target="_blank">
+<a href="https://pinoy365agent.pinoy365.bet/register.html"
+target="_blank"
+rel="noopener noreferrer nofollow">
 Mag-Register Ngayon
 </a>
 </div>
@@ -134,6 +139,9 @@ Mag-Register Ngayon
 <section>
 <h2>🔥 Limited-Time Bonus</h2>
 <div id="countdown" style="text-align:center;font-size:1.8rem;color:var(--red)"></div>
+<p style="text-align:center;color:#fff;margin-top:10px;">
+⚠️ Promo resets every 24 hours. Claim your bonus now.
+</p>
 </section>
 
 <section>
@@ -142,6 +150,7 @@ Mag-Register Ngayon
 <div class="card"><h3>🔒 SSL Secured</h3><p>Encrypted at safe ang lahat ng transactions.</p></div>
 <div class="card"><h3>👥 Libu-libong Players</h3><p>Maraming Pinoy ang araw-araw na naglalaro.</p></div>
 <div class="card"><h3>🤝 24/7 Support</h3><p>Live chat at Telegram support anytime.</p></div>
+<div class="card"><h3>⚡ Fast Withdrawals</h3><p>Mabilis ang payouts via supported local payment methods.</p></div>
 </div>
 </section>
 
@@ -178,16 +187,20 @@ Mag-Register Ngayon
 </footer>
 
 <!-- Floating Buttons -->
-<a class="floating-register" href="https://www.pinoy365.bet/register?affiliateCode=websitepinoy" target="_blank">
+<a class="floating-register"
+href="https://pinoy365agent.pinoy365.bet/register.html"
+target="_blank"
+rel="noopener noreferrer nofollow">
 Register 🎁
 </a>
 
-<a class="telegram" href="https://t.me/pinoy365customerservice1" target="_blank">
+<a class="telegram"
+href="https://t.me/pinoy365customerservice1"
+target="_blank">
 Telegram 💬
 </a>
 
 <script>
-// Persistent Countdown
 let end = localStorage.getItem("promoEnd");
 if(!end){
 let d=new Date();d.setHours(d.getHours()+24);
@@ -197,23 +210,19 @@ end=d;
 
 function tick(){
 let diff=end-new Date();
-if(diff<=0){countdown.innerHTML="Promo Ended";return}
+if(diff<=0){
+document.getElementById("countdown").innerHTML="Promo Ended";
+return;
+}
 let h=Math.floor(diff/36e5),
 m=Math.floor(diff%36e5/6e4),
 s=Math.floor(diff%6e4/1e3);
-countdown.innerHTML=`${h}h ${m}m ${s}s`;
+document.getElementById("countdown").innerHTML=`${h}h ${m}m ${s}s`;
 }
 setInterval(tick,1000);tick();
 
-// Footer year
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
-
-<!-- Hidden SEO Content -->
-<section style="display:none">
-<h2>Pinoy365 Online Casino Philippines</h2>
-<p>Pinoy365 ay online casino at sports betting platform para sa mga Pinoy.</p>
-</section>
 
 </body>
 </html>
